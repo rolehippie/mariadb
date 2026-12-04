@@ -279,7 +279,7 @@ Architecture for exporter binary
 #### Default value
 
 ```YAML
-mariadb_exporter_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+mariadb_exporter_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'armv5', 'armv6l': 'armv6', 'armv7l': 'armv7', 'mips': 'mips', 'mipsel': 'mipsle', 'mips64': 'mips64', 'mips64el': 'mips64le', 'ppc64': 'ppc64', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### mariadb_exporter_args
@@ -1102,7 +1102,7 @@ Upstream repo architecture
 #### Default value
 
 ```YAML
-mariadb_upstream_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+mariadb_upstream_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'ppc64le': 'ppc64el', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 ```
 
 ### mariadb_upstream_mirror

@@ -12,7 +12,7 @@ mariadb_upstream_version: 11.8
 mariadb_upstream_mirror: http://mirror.23m.com/mariadb/repo
 
 # @var mariadb_upstream_arch:description: Upstream repo architecture
-mariadb_upstream_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+mariadb_upstream_arch: "{{ {'x86_64': 'amd64', 'aarch64': 'arm64', 'arm64': 'arm64', 'ppc64le': 'ppc64el', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 
 # @var mariadb_image:description: Docker image to use for deployment
 mariadb_image: "mariadb:{{ mariadb_upstream_version }}"
@@ -297,7 +297,7 @@ mariadb_exporter_version: 0.21.0
 mariadb_exporter_download: "https://github.com/prometheus/mysqld_exporter/releases/download/v{{ mariadb_exporter_version }}/mysqld_exporter-{{ mariadb_exporter_version }}.linux-{{ mariadb_exporter_arch }}.tar.gz"
 
 # @var mariadb_exporter_arch:description: Architecture for exporter binary
-mariadb_exporter_arch: "{{ 'arm64' if ansible_facts['architecture'] in ['aarch64', 'arm64'] else 'amd64' }}"
+mariadb_exporter_arch: "{{ {'x86_64': 'amd64', 'i386': '386', 'i686': '386', 'aarch64': 'arm64', 'arm64': 'arm64', 'armv5tel': 'armv5', 'armv6l': 'armv6', 'armv7l': 'armv7', 'mips': 'mips', 'mipsel': 'mipsle', 'mips64': 'mips64', 'mips64el': 'mips64le', 'ppc64': 'ppc64', 'ppc64le': 'ppc64le', 'riscv64': 'riscv64', 's390x': 's390x'}.get(ansible_facts['architecture'], 'amd64') }}"
 
 # @var mariadb_exporter_image:description: Docker image to use for deployment on OAuth2 Proxy
 mariadb_exporter_image: "prom/mysqld-exporter:v{{ mariadb_exporter_version }}"
