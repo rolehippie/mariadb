@@ -1,5 +1,36 @@
 # Changelog
 
+## [4.8.0](https://github.com/rolehippie/mariadb/compare/v4.7.0...v4.8.0) (2026-12-07)
+
+* automated release update [skip ci] ([56c78fe](https://github.com/rolehippie/mariadb/commit/56c78fe6e7c5f248e205ff0828c22755b8d32452))
+* automated release update [skip ci] ([0bd6ed4](https://github.com/rolehippie/mariadb/commit/0bd6ed478096e8eb25aeb192a9be5e00c2d3a508))
+* automated release update [skip ci] ([48501ac](https://github.com/rolehippie/mariadb/commit/48501acc239fa57f91a84c1fce90badacf86f9c1))
+* automated release update [skip ci] ([94ab19e](https://github.com/rolehippie/mariadb/commit/94ab19e3536014a9facf91f45e9be4a47216cbda))
+* automated release update [skip ci] ([0a1aae8](https://github.com/rolehippie/mariadb/commit/0a1aae86b76752584d29991ba009d5b13535f9fa))
+
+### Features
+
+* extend arch detection list to all available values ([9c203cd](https://github.com/rolehippie/mariadb/commit/9c203cd059549380baecddc8c05c4a5609b45206))
+
+### Dependencies
+
+* **mise:** update dependency pipx:ansible-core to v2.22.0 ([#96](https://github.com/rolehippie/mariadb/issues/96)) ([0b8ac22](https://github.com/rolehippie/mariadb/commit/0b8ac225ab67c8e96188950fdd74207b7b96779a))
+* **mise:** update dependency pipx:ansible-core to v2.22.1 ([#106](https://github.com/rolehippie/mariadb/issues/106)) ([9b6e109](https://github.com/rolehippie/mariadb/commit/9b6e10939128fa4cba11f417379535d671fbfae7))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.4 ([#100](https://github.com/rolehippie/mariadb/issues/100)) ([ac6cb32](https://github.com/rolehippie/mariadb/commit/ac6cb3246745ce197c263e87ed5675bc58027f6f))
+* **mise:** update dependency pipx:ansible-doctor to v8.4.5 ([#102](https://github.com/rolehippie/mariadb/issues/102)) ([d4a0655](https://github.com/rolehippie/mariadb/commit/d4a06550b2db26c958f2b7635520ee9d9abf8248))
+* **mise:** update dependency pipx:ansible-lint to v26.11.0 ([#98](https://github.com/rolehippie/mariadb/issues/98)) ([6c29e8b](https://github.com/rolehippie/mariadb/commit/6c29e8bdfc165dd55c8232bdf81d0caa4ef6f245))
+* **mise:** update dependency pipx:ansible-lint to v26.11.1 ([#103](https://github.com/rolehippie/mariadb/issues/103)) ([3f07f88](https://github.com/rolehippie/mariadb/commit/3f07f88b862515df8bd2fafc4497f587e5336c95))
+* **mise:** update dependency pipx:molecule to v26.11.0 ([#99](https://github.com/rolehippie/mariadb/issues/99)) ([499af73](https://github.com/rolehippie/mariadb/commit/499af73f6a12d9bd9ff1ce07f85e546ab75c2293))
+* **mise:** update dependency pipx:molecule to v26.11.1 ([#104](https://github.com/rolehippie/mariadb/issues/104)) ([8046f8f](https://github.com/rolehippie/mariadb/commit/8046f8f5c1865a385d08b47dfe6ce1fd9134226b))
+* **mise:** update dependency pipx:molecule to v26.12.0 ([#108](https://github.com/rolehippie/mariadb/issues/108)) ([a8236e7](https://github.com/rolehippie/mariadb/commit/a8236e706ccd3af64757bf51455beefb10643e05))
+* **mise:** update dependency prek to v0.5.10 ([#97](https://github.com/rolehippie/mariadb/issues/97)) ([8dc7215](https://github.com/rolehippie/mariadb/commit/8dc7215befad7650f8cae423873e9dc0a5351a49))
+* **mise:** update dependency prek to v0.5.11 ([#101](https://github.com/rolehippie/mariadb/issues/101)) ([1ebdb77](https://github.com/rolehippie/mariadb/commit/1ebdb7713f25f77d7590d2eb3126a81d9cea4a1e))
+* **mise:** update dependency prek to v0.5.12 ([#105](https://github.com/rolehippie/mariadb/issues/105)) ([5ba3903](https://github.com/rolehippie/mariadb/commit/5ba390358a12de37c1afc74045f666a898f87350))
+* **mise:** update dependency prek to v0.5.9 ([#95](https://github.com/rolehippie/mariadb/issues/95)) ([d147654](https://github.com/rolehippie/mariadb/commit/d147654696534150dff4bf789a85f7bb621505fa))
+* **mise:** update dependency prek to v0.6.0 ([#107](https://github.com/rolehippie/mariadb/issues/107)) ([5aa5e33](https://github.com/rolehippie/mariadb/commit/5aa5e33f0a95118ab1a704b1bd93086081da4bfc))
+* **mise:** update dependency prek to v0.6.1 ([#109](https://github.com/rolehippie/mariadb/issues/109)) ([bbcbf70](https://github.com/rolehippie/mariadb/commit/bbcbf70290ba48e7852c6adb54233f721b900919))
+* **mise:** update node.js to v26 ([#94](https://github.com/rolehippie/mariadb/issues/94)) ([f6fcd80](https://github.com/rolehippie/mariadb/commit/f6fcd80c300597ae49a0ef441be65f10181d8eba))
+
 ## [4.7.0](https://github.com/rolehippie/mariadb/compare/v4.6.0...v4.7.0) (2026-10-26)
 
 ### Dependencies
